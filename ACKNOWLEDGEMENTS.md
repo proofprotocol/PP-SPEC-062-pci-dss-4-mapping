@@ -1,7 +1,7 @@
 # Acknowledgements
 
 Work: PP-SPEC-062: Proof of Efficacy Mapping to PCI DSS v4.0.1
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 [ACKNOWLEDGED]
 None
