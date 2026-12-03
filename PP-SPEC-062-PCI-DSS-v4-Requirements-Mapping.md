@@ -5,7 +5,7 @@
 | Status | DRAFT v0.1 |
 | Author | Craig Thomas Ellrod |
 | Date | October 8, 2026 |
-| License | Apache License 2.0 |
+| License | CC BY 4.0 (earlier releases Apache License 2.0) |
 | Maps to | Payment Card Industry Data Security Standard (PCI DSS) v4.0.1, PCI Security Standards Council |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -96,7 +96,7 @@ External frameworks can identify **what to test or examine**. Proof Protocol ind
 
 No external framework is required for Proof Protocol to operate. An implementation MAY use PCI DSS v4.0.1, another recognized framework, a proprietary threat model, several frameworks simultaneously, or no external framework when the test condition is otherwise sufficiently defined.
 
-Adding, replacing, muting, or removing a framework mapping does not alter the Proof Protocol architecture, evidence model, Proof of Efficacy determination, ProofBundle™, ProofStamp™, ProofRegister™, or independent corroboration requirements.
+Adding, replacing, muting, or removing a framework mapping does not alter the Proof Protocol architecture, evidence model, Proof of Efficacy determination, ProofBundle™, ProofStamp™, ProofRegister™, or proof requirements.
 
 A framework mapping therefore establishes **interoperability**, not architectural dependency.
 
@@ -116,7 +116,7 @@ PCI DSS is external work owned and published by the PCI Security Standards Counc
 
 Names, marks, and designations including PCI Security Standards Council, PCI SSC, and PCI DSS remain the property of PCI Security Standards Council, LLC. Use of these names in this specification is nominative and descriptive only.
 
-This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 Contributors MUST NOT copy PCI DSS requirement text, testing procedures, customized approach objectives, applicability notes, guidance, glossary definitions, or templates into this repository. Reference requirement identifiers and independently authored descriptions only. A Proof Protocol result is not a PCI DSS assessment, Report on Compliance, Attestation of Compliance, or validation of compliance.
 
@@ -140,4 +140,4 @@ This mapping is versioned independently of PCI DSS v4.0.1. Material upstream cha
 
 ---
 
-*Proof Protocol · proofprotocol.io · Apache License 2.0*
+*Proof Protocol · proofprotocol.io · CC BY 4.0*
